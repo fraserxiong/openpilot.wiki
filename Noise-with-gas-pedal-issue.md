@@ -1,5 +1,5 @@
 ### Known affected community member: 
-snowwolf3388, tape, VirtuallyChris
+snowwolf3388, tape
 
 ### Known affected car model: 
 The issue seems not car specific, but we have seen many honda with the same issue. 
