@@ -2,7 +2,8 @@
 snowwolf3388, tape, kwong, Aragon
 
 ### Known affected car model: 
-The issue seems not car specific, but we have seen many honda with the same issue. So far: Odyssey and Pilot.
+The issue seems not car specific, but we have seen many honda with the same issue. 
+So far, it has been confirmed in Odyssey, Ridgeline, and Pilot.
 It is also possible that Honda is the most car brand with a comma pedal. 
 
 ### Issue:
