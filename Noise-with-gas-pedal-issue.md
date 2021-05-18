@@ -1,8 +1,12 @@
 ### Known affected community member: 
-snowwolf3388, tape
+snowwolf3388, tape, VirtuallyChris
+
+### Known affected car model: 
+The issue seems not car specific, but we have seen many honda with the same issue. 
+It is also possible that Honda is the most car brand with a comma pedal. 
 
 ### Issue:
-OP disengages randomly or OP disengages immediately after enable.
+OP disengages randomly, or OP disengages immediately after enable.
 
 ### Current fix:
 Code change on panda safety, increase `HONDA_GAS_INTERCEPTOR_THRESHOLD` from `344` to `15000`.
@@ -16,4 +20,4 @@ N/A
 
 ### Other:
 If it is possible, I suggest community members get a new gas pedal and change the gas pedal to confirm that their gas pedal is malfunctioning.
-This issue won't affect the car without OP because ECU will not react to a small spike which in a way is a noise filter.
+This issue won't affect the car without OP because ECU will not react to a small spike, which is a noise filter.
