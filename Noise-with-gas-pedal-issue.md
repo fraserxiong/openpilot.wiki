@@ -1,8 +1,8 @@
 ### Known affected community member: 
-snowwolf3388, tape
+snowwolf3388, tape, kwong
 
 ### Known affected car model: 
-The issue seems not car specific, but we have seen many honda with the same issue. 
+The issue seems not car specific, but we have seen many honda with the same issue. So far: Odyssey and Pilot.
 It is also possible that Honda is the most car brand with a comma pedal. 
 
 ### Issue:
