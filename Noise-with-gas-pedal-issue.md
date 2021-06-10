@@ -1,5 +1,5 @@
 ### Known affected community member: 
-snowwolf3388, tape, kwong, Aragon, yitzchok, dude_himself
+snowwolf3388, tape, kwong, Aragon, yitzchok, dude_himself, anthony.flores, solrcp1234, m.locoteta, TylerG
 
 ### Known affected car model: 
 The issue seems not car specific, but we have seen many Hondas with the same issue. 
