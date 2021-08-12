@@ -11,9 +11,8 @@ OP disengages randomly, or OP disengages immediately after enable.
 
 
 ### Current fix:
-Code change on panda safety, increase `HONDA_GAS_INTERCEPTOR_THRESHOLD` from `344` to `15000`.
 
-Code change on honda carstate, increase `self.user_gas_pressed = self.user_gas >` from `0` to `20`.
+Code change on ```selfdrive/car/honda/carstate.py```, increase `self.user_gas_pressed = self.user_gas >` from `0` to `20`.
 
 If you want to try the current fix, you can use this fork based off of Kegman’s ```git clone --branch Pedal-fix_kegman https://github.com/fraserxiong/openpilot.git```
 
