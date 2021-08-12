@@ -15,7 +15,7 @@ Code change on panda safety, increase `HONDA_GAS_INTERCEPTOR_THRESHOLD` from `34
 
 Code change on honda carstate, increase `self.user_gas_pressed = self.user_gas >` from `0` to `20`.
 
-If you want to try the current fix, you can use this fork based off of Kegman’s ```git clone --branch 2020Odyssey-withpedal https://github.com/fraserxiong/openpilot.git```
+If you want to try the current fix, you can use this fork based off of Kegman’s ```git clone --branch Pedal-fix_kegman https://github.com/fraserxiong/openpilot.git```
 
 Or this fork based off of Stock release2 ```git clone --branch Pedal-fix_release2 https://github.com/fraserxiong/openpilot.git```
 
