@@ -14,9 +14,9 @@ OP disengages randomly, or OP disengages immediately after enable.
 
 Code change on ```selfdrive/car/honda/carstate.py```, increase `self.user_gas_pressed = self.user_gas >` from `0` to `20`.
 
-If you want to try the current fix, you can use this fork based off of Kegman’s ```git clone --branch Pedal-fix_kegman https://github.com/fraserxiong/openpilot.git```
+If you want to try the current fix, you can use this fork based off of Kegman’s ```git clone --branch Pedal-fix_kegman https://github.com/fraserxiong/openpilot.git``` OR ```https://smiskol.com/fork/fraserxiong/Pedal-fix_kegman```
 
-Or this fork based off of Stock release2 ```git clone --branch Pedal-fix_release2 https://github.com/fraserxiong/openpilot.git```
+Or this fork based off of Stock release2 ```git clone --branch Pedal-fix_release2 https://github.com/fraserxiong/openpilot.git``` OR ```https://smiskol.com/fork/fraserxiong/Pedal-fix_release2```
 
 ### Future fix:
 The signal noise from the gas pedal is unpredictable, so implementing a noise filter will be the best fix.
