@@ -16,6 +16,7 @@ Code change on ```selfdrive/car/honda/carstate.py```, increase `self.user_gas_pr
 
 If you want to try the current fix, you can try the following branch
 
+EON Gold, C2:
 * Based off Stock release2 
 > * ```git clone --branch Pedal-fix_release2 https://github.com/fraserxiong/openpilot.git``` 
 > * ```https://smiskol.com/fork/fraserxiong/Pedal-fix_release2```
@@ -27,6 +28,11 @@ If you want to try the current fix, you can try the following branch
 * Based off Kegman ```untested-0.8.2-awesomeness``` 
 > * ```git clone --branch Pedal-fix_kegman https://github.com/fraserxiong/openpilot.git``` 
 > * ```https://smiskol.com/fork/fraserxiong/Pedal-fix_kegman```
+
+EON Gold, C2, C3:
+* Based off Aragon ```0.8.10-model-0.8.9-release-honda``` 
+> * ```git clone --branch Pedal-fix_aragon_089 https://github.com/fraserxiong/openpilot.git``` 
+> * ```https://smiskol.com/fork/fraserxiong/Pedal-fix_aragon_089```
 
 ### Future fix:
 The signal noise from the gas pedal is unpredictable, so implementing a noise filter will be the best fix.
