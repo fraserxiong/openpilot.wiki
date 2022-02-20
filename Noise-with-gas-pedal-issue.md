@@ -17,6 +17,10 @@ Code change on ```selfdrive/car/honda/carstate.py```, increase `self.user_gas_pr
 If you want to try the current fix, you can try the following branch
 
 EON Gold, C2:
+
+* Current working fix
+> * ```https://smiskol.com/fork/fraserxiong/EXPERIMENT_aragon-089```
+
 * Based off Stock release2 
 > * ```git clone --branch Pedal-fix_release2 https://github.com/fraserxiong/openpilot.git``` 
 > * ```https://smiskol.com/fork/fraserxiong/Pedal-fix_release2```
