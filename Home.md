@@ -5,4 +5,5 @@ This is openpilot related knowledge
 
 ## Currently working on fixing
 [Noise with gas pedal issue](https://github.com/fraserxiong/openpilot/wiki/Noise-with-gas-pedal-issue)
+[SDSU disconnect issue](https://github.com/fraserxiong/openpilot/wiki/Noise-with-gas-pedal-issue)
 
