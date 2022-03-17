@@ -2,7 +2,7 @@
 You can install the following branch to solve the issue: <br/>
 * Based off shane's SA-master
 > * ```git clone --branch SDSU-fix_SA-master-0.8.13 https://github.com/fraserxiong/openpilot.git``` 
-> * ```https://smiskol.com/fork/fraserxiong/SDSU-fix_SA-master-0.8.13```
+> * ```https://installer.comma.ai/fraserxiong/SDSU-fix_SA-master-0.8.13```
 
 ## Cause of the issue
 On Nov 5th, 2021, there was a commit that deleted the line of
