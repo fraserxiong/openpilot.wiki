@@ -12,7 +12,11 @@ OP disengages randomly, or OP disengages immediately after enable.
 
 ### Current fix:
 
-Code change on ```selfdrive/car/honda/carstate.py```, increase `self.user_gas_pressed = self.user_gas >` from `0` to `20`.
+Code change on ```selfdrive/car/honda/carstate.py```, increase `ret.gasPressed = ret.gas >` from `0` to `20`.
+
+&
+
+Code change on ```panda/board/safety/safety_honda.h```, increase `const int HONDA_GAS_INTERCEPTOR_THRESHOLD =' from `492` to `15000;` then flash panda: https://github.com/commaai/openpilot/wiki/Panda-Flashing, be sure to `pkill -f boardd && pkill -f openpilot` first, then `sudo reboot`.
 
 If you want to try the current fix, you can try the following branch
 
