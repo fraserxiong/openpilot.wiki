@@ -16,7 +16,7 @@ Code change on ```selfdrive/car/honda/carstate.py```, increase `ret.gasPressed =
 
 &
 
-Code change on ```panda/board/safety/safety_honda.h```, increase `const int HONDA_GAS_INTERCEPTOR_THRESHOLD =' from `492` to `15000;` then flash panda: https://github.com/commaai/openpilot/wiki/Panda-Flashing, be sure to `pkill -f boardd && pkill -f openpilot` first, then `sudo reboot`.
+Code change on ```panda/board/safety/safety_honda.h```, increase `const int HONDA_GAS_INTERCEPTOR_THRESHOLD =` from `492` to `15000;` then flash panda: https://github.com/commaai/openpilot/wiki/Panda-Flashing, be sure to `pkill -f boardd && pkill -f openpilot` first, then `sudo reboot`.
 
 If you want to try the current fix, you can try the following branch
 
