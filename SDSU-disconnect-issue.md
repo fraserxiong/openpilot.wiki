@@ -13,4 +13,4 @@ Which cause EON to start controlling without realizing SDSU exist
 The current fix is to add the deleted line back so that EON can wait for 1s before controlling starts.
 
 ## Future of the fix 
-From 0.8.14 onward, the line will add back to openpilot, and you can discard the SDSU-fix branch.
+Comma has not added the fix yet.
